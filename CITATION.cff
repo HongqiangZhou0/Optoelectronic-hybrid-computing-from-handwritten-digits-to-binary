@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article listed in preferred-citation."
+type: software
+title: >-
+  TDM optoelectronic neural networks for 16-class (0-9, A-F) EMNIST
+  classification, with an optional Hamming(7,4) check mechanism
+abstract: >-
+  Reference implementation of time-division multiplexed (TDM) optoelectronic
+  neural networks. The optoelectronic model encodes a hexadecimal digit onto
+  seven or four bit-channels, each carrying a learnable amplitude mask that is
+  propagated through free space and multiplied by a learnable phase profile
+  before detection. Electronic baselines (MLP, CNN, DNN) share the same bit
+  encoding so that the contribution of the optical front end can be isolated.
+  An optional Hamming(7,4) check mechanism exploits the redundant parity bits
+  to correct single-bit errors after detection.
+authors:
+  - family-names: Guo
+    given-names: Licheng
+version: 1.0.0
+date-released: 2026-12-07
+license: MIT
+url: "https://doi.org/10.1016/j.optlaseng.2026.110178"
+# TODO: uncomment and fill in after the GitHub repository exists
+# repository-code: "https://github.com/<account>/<repository>"
+keywords:
+  - optoelectronic computing
+  - optoelectronic neural networks
+  - time-division multiplexing
+  - Hamming check mechanism
+  - diffractive optical neural network
+preferred-citation:
+  type: article
+  title: >-
+    Optoelectronic hybrid computing from handwritten digits to binary based
+    on time-division multiplexed neural networks
+  authors:
+    - family-names: Guo
+      given-names: Licheng
+  journal: "Optics and Lasers in Engineering"
+  volume: 208
+  article-number: 110178
+  year: 2027
+  doi: "10.1016/j.optlaseng.2026.110178"
